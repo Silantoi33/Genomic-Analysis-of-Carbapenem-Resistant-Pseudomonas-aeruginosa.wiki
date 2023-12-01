@@ -7,10 +7,10 @@ As bioinformatics trainees at the Walter Reed Army Institute of Research-Kemri, 
  
 
 # Members
-- Kelvin Kariuki
+- Kevin Kariuki
 - Brian Silantoi
 
 # Project Supervisors
 - Collins Kigen
-- James 
+- James Wachira
 - Natasha Vanessa
