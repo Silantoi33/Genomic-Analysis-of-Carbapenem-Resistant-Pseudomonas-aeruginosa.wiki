@@ -43,7 +43,7 @@ done
 ```
 
 # Step 2: Running strain typing (MLST)
-## Script
+## Bash script
 ```
 # do mlst
 
@@ -55,5 +55,74 @@ done
 for b in *.fsa_nt
 do
 mlst $b | cut -f 1,2,3 >> /home/sequser/Downloads/GACRPA-Project/gacrpa_results/gacrpa_mlst.tsv
+done
+```
+## Output
+```
+AE004091.2.fa	paeruginosa	-
+CP014999.1.fa	paeruginosa	277
+CP015001.1.fa	paeruginosa	277
+CP015003.1.fa	paeruginosa	277
+CP021380.2.fa	paeruginosa	277
+LVXB01.1.fsa_nt	paeruginosa	277
+PHSS01.1.fsa_nt	paeruginosa	277
+PHST01.1.fsa_nt	paeruginosa	277
+```
+# Screening for AMR Genes
+## Abricate
+### Setup
+```
+conda create -n abricate -c bioconda abricate
+```
+## Bash script
+```
+#do resfinder and card
+
+#do resfinder first
+
+for a in *.fa
+do
+abricate --db resfinder --csv $a >> /home/sequser/Downloads/GACRPA-Project/gacrpa_results/gacrpa_resfinder.csv
+done
+
+for b in *.fsa_nt
+do
+abricate --db resfinder --csv $b >> /home/sequser/Downloads/GACRPA-Project/gacrpa_results/gacrpa_resfinder.csv
+done
+
+#do now card
+
+for c in *.fa
+do
+abricate --db card --csv $c >> /home/sequser/Downloads/GACRPA-Project/gacrpa_results/gacrpa_card.csv
+done
+
+for d in *.fsa_nt
+do
+abricate --db card --csv $d >> /home/sequser/Downloads/GACRPA-Project/gacrpa_results/gacrpa_card.csv
+done
+
+#do virulence
+
+for e in *.fa
+do
+abricate --db vfdb --csv $e >> /home/sequser/Downloads/GACRPA-Project/gacrpa_results/gacrpa_vfdb.csv
+done
+
+for f in *.fsa_nt
+do
+abricate --db vfdb --csv $f >> /home/sequser/Downloads/GACRPA-Project/gacrpa_results/gacrpa_vfdb.csv
+done
+
+# do plasmidfinder
+
+for g in *.fa
+do
+abricate --db plasmidfinder --csv $g >> /home/sequser/Downloads/GACRPA-Project/gacrpa_results/gacrpa_plasmids.csv
+done
+
+for h in *.fsa_nt
+do
+abricate --db plasmidfinder --csv $h >> /home/sequser/Downloads/GACRPA-Project/gacrpa_results/gacrpa_plasmids.csv
 done
 ```
