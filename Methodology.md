@@ -324,3 +324,8 @@ after uploading on the left side of your screen, on Branch lengths tap "ignore" 
 
 ### Results
 [Tree](https://itol.embl.de/tree/418957297891701678638)
+
+## Comparative Genomic Analysis Using BRIG 0.95
+We followed a youtube tutorial to use BRIG
+- To install we follow this youtube tutorial to install BRIG. Click [here](https://youtu.be/dWqypXMmar4?si=senrGHNkICaRABRr)
+- After installing we still used youtube tutorial to run BRIG. Click [here](https://youtu.be/pobQgE4z-5Q?si=Tdff_a9ba__QErxH)
