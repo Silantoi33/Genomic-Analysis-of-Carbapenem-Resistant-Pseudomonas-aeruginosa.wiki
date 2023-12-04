@@ -231,6 +231,16 @@ PHSS01.1_prokka
 PHST01.1_prokka
 ```
 ## Gene alignment using Roary 3.13.0
+### Setup
+```
+conda create -n roary
+```
+```
+conda activate roary
+```
+```
+mamba install roary
+```
 Prokka output has .gff files. The .gff files are used in roary pipeline to align genes.
 
 We `cd` to all prokka results directory and copied the .gff files to new directory called GFF
@@ -251,7 +261,7 @@ PHST01.1.gff
 roary -f roaryresults -e -n -v -mafft -p 16 *.gff
 
 ```
-### Outout
+### Outouthttps://itol.embl.de/tree/418957297891701678638
 ```
 accessory_binary_genes.fa         
 accessory.header.embl          
