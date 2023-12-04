@@ -261,7 +261,7 @@ PHST01.1.gff
 roary -f roaryresults -e -n -v -mafft -p 16 *.gff
 
 ```
-### Outouthttps://itol.embl.de/tree/418957297891701678638
+### Outout
 ```
 accessory_binary_genes.fa         
 accessory.header.embl          
