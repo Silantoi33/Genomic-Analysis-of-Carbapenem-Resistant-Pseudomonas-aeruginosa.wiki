@@ -78,7 +78,7 @@ LVXB01.1.fsa_nt	paeruginosa	277
 PHSS01.1.fsa_nt	paeruginosa	277
 PHST01.1.fsa_nt	paeruginosa	277
 ```
-# Screening for AMR Genes
+# Step 3: Screening for AMR Genes
 ## Abricate
 ### Setup
 ```
@@ -179,7 +179,7 @@ done
 
 [vfdb](https://github.com/Silantoi33/Genomic-Analysis-of-Carbapenem-Resistant-Pseudomonas-aeruginosa/blob/main/gacrpa_vfdb.csv)
 
-## Pangenome Annotation using Prokka 1.11
+## Step 4: Pangenome Annotation using Prokka 1.11
 Genome annotation is the process of identifying functional elements along the sequence of a genome, thus giving meaning to it. It is necessary because the sequencing of DNA produces sequences of unknown function.
 
 ### Setup
@@ -230,7 +230,7 @@ LVXB01.1_prokka
 PHSS01.1_prokka  
 PHST01.1_prokka
 ```
-## Gene alignment using Roary 3.13.0
+## Step 5: Gene alignment using Roary 3.13.0
 ### Setup
 ```
 conda create -n roary
@@ -286,7 +286,7 @@ number_of_unique_genes.Rtab
 ```
 The file that has aligned sequences is ****core_gene_alignment.aln****
 
-## Phylogenetic construction using RAxML-NG 0.9.0
+## Step 6: Phylogenetic construction using RAxML-NG 0.9.0
 
 ## Setup
 ```
@@ -325,7 +325,7 @@ after uploading on the left side of your screen, on Branch lengths tap "ignore" 
 ### Results
 [Tree](https://itol.embl.de/tree/418957297891701678638)
 
-## Comparative Genomic Analysis Using BRIG 0.95
+## Step 7: Comparative Genomic Analysis Using BRIG 0.95
 We followed a youtube tutorial to use BRIG
 - To install we follow this youtube tutorial to install BRIG. Click [here](https://youtu.be/dWqypXMmar4?si=senrGHNkICaRABRr)
 - After installing we still used youtube tutorial to run BRIG. Click [here](https://youtu.be/pobQgE4z-5Q?si=Tdff_a9ba__QErxH)
