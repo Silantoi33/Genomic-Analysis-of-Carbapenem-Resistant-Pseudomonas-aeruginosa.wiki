@@ -323,7 +323,7 @@ upload this output file from raxml-ng ****core_gene_alignment.aln.raxml.bestTree
 after uploading on the left side of your screen, on Branch lengths tap "ignore" to visualize your tree.
 
 ### Results
-[Tree](https://itol.embl.de/tree/418957297891701678638)
+[Tree](https://github.com/Silantoi33/Genomic-Analysis-of-Carbapenem-Resistant-Pseudomonas-aeruginosa/blob/main/Screenshot%20from%202023-12-01%2017-22-43.png)
 
 ## Step 7: Comparative Genomic Analysis Using BRIG 0.95
 We followed a youtube tutorial to use BRIG
