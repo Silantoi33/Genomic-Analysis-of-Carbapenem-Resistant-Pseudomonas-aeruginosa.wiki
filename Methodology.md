@@ -231,4 +231,31 @@ PHST01.1.gff
 roary -f roaryresults -e -n -v -mafft -p 16 *.gff
 
 ```
+### Outout
+```
+accessory_binary_genes.fa         
+accessory.header.embl          
+clustered_proteins          
+core_accessory.tab          
+gene_presence_absence.csv       
+number_of_genes_in_pan_genome.Rtab  
+pan_genome_reference.fa
+accessory_binary_genes.fa.newick  
+accessory.tab                  
+core_accessory_graph.dot    
+core_alignment_header.embl  
+gene_presence_absence.Rtab      
+number_of_new_genes.Rtab            
+summary_statistics.txt
+accessory_graph.dot               
+blast_identity_frequency.Rtab  
+core_accessory.header.embl  
+core_gene_alignment.aln     
+number_of_conserved_genes.Rtab  
+number_of_unique_genes.Rtab
+```
+The file that has aligned sequences is ****core_gene_alignment.aln****
+
+### Phylogenetic construction using RAxML-NG 0.9.0
+
 
