@@ -157,3 +157,4 @@ do
 abricate --db plasmidfinder --csv $h >> /home/sequser/Downloads/GACRPA-Project/gacrpa_results/gacrpa_plasmids.csv
 done
 ```
+## Resfinder results
