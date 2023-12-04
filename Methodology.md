@@ -157,4 +157,78 @@ do
 abricate --db plasmidfinder --csv $h >> /home/sequser/Downloads/GACRPA-Project/gacrpa_results/gacrpa_plasmids.csv
 done
 ```
-## Resfinder results
+## Results
+[Resfinder](https://github.com/Silantoi33/Genomic-Analysis-of-Carbapenem-Resistant-Pseudomonas-aeruginosa/blob/main/gacrpa_resfinder.csv)
+
+[card](https://github.com/Silantoi33/Genomic-Analysis-of-Carbapenem-Resistant-Pseudomonas-aeruginosa/blob/main/gacrpa_card.csv)
+
+[vfdb](https://github.com/Silantoi33/Genomic-Analysis-of-Carbapenem-Resistant-Pseudomonas-aeruginosa/blob/main/gacrpa_vfdb.csv)
+
+## Pangenome Annotation using Prokka 1.11
+Genome annotation is the process of identifying functional elements along the sequence of a genome, thus giving meaning to it. It is necessary because the sequencing of DNA produces sequences of unknown function.
+
+### Setup
+```
+conda create -n prokka
+```
+```
+conda activate prokka
+```
+```
+conda install -c bioconda prokka
+```
+### Script
+```
+#loops through each file
+#use prokka to do annotation
+
+for file in *.fa
+do 
+tag=${file%.fa}
+prokka --cpus 16 --prefix "$tag" --locustag "$tag" --outdir "$tag"_prokka "$file"
+done
+
+
+for file in *.fsa_nt
+do
+tag=${file%.fsa_nt}
+prokka --cpus 16 --prefix "$tag" --locustag "$tag" --outdir "$tag"_prokka "$file"
+done
+
+#move output to another directory
+
+mv *_prokka ./gacrpa_results/prokka
+```
+### Output
+```
+AE004091.2_prokka
+CP014999.1_prokka  
+CP015001.1_prokka  
+CP015003.1_prokka  
+CP021380.2_prokka 
+LVXB01.1_prokka  
+PHSS01.1_prokka  
+PHST01.1_prokka
+```
+## Gene alignment using Roary 3.13.0
+Prokka output has .gff files. The .gff files are used in roary pipeline to align genes.
+
+We `cd` to all prokka results directory and copied the .gff files to new directory called GFF
+
+### GFF output
+```
+AE004091.2.gff  
+CP014999.1.gff  
+CP015001.1.gff  
+CP015003.1.gff  
+CP021380.2.gff  
+LVXB01.1.gff  
+PHSS01.1.gff  
+PHST01.1.gff
+```
+### Roary Command to alignment .gff files
+```
+roary -f roaryresults -e -n -v -mafft -p 16 *.gff
+
+```
+
