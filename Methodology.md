@@ -8,6 +8,11 @@ pip install ncbi-acc-download
 
 ## Bash script
 ```
+#!/bin/bash
+#Authors: Silantoi & Kevin
+#Date: 27/11/2023
+#Modified Date: 27/11/2023
+#Use: bash script name
 #loops through each file
 #links
 
@@ -45,6 +50,11 @@ done
 # Step 2: Running strain typing (MLST)
 ## Bash script
 ```
+#!/bin/bash
+#Authors: Silantoi & Kevin
+#Date: 27/11/2023
+#Modified Date: 27/11/2023
+#Use: bash script name
 # do mlst
 
 for a in *.fa
@@ -107,6 +117,11 @@ ResFinder uses BLAST for identification of acquired antimicrobial resistance gen
 The **virulence factor database** (VFDB, http://www.mgc.ac.cn/VFs/) provides up-to-date knowledge of virulence factors (VFs) of various bacterial pathogens. 
 ## Bash script
 ```
+#!/bin/bash
+#Authors: Silantoi & Kevin
+#Date: 27/11/2023
+#Modified Date: 27/11/2023
+#Use: bash script name
 #do resfinder and card
 
 #do resfinder first
@@ -179,6 +194,11 @@ conda install -c bioconda prokka
 ```
 ### Script
 ```
+#!/bin/bash
+#Authors: Silantoi & Kevin
+#Date: 27/11/2023
+#Modified Date: 27/11/2023
+#Use: bash script name
 #loops through each file
 #use prokka to do annotation
 
@@ -258,4 +278,14 @@ The file that has aligned sequences is ****core_gene_alignment.aln****
 
 ### Phylogenetic construction using RAxML-NG 0.9.0
 
+## Setup
+```
+conda create -n raxml
+```
+```
+conda activate raxml
+```
+```
+conda install raxml-ng
+```
 
