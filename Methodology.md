@@ -286,7 +286,7 @@ number_of_unique_genes.Rtab
 ```
 The file that has aligned sequences is ****core_gene_alignment.aln****
 
-### Phylogenetic construction using RAxML-NG 0.9.0
+## Phylogenetic construction using RAxML-NG 0.9.0
 
 ## Setup
 ```
