@@ -329,3 +329,6 @@ after uploading on the left side of your screen, on Branch lengths tap "ignore" 
 We followed a youtube tutorial to use BRIG
 - To install we follow this youtube tutorial to install BRIG. Click [here](https://youtu.be/dWqypXMmar4?si=senrGHNkICaRABRr)
 - After installing we still used youtube tutorial to run BRIG. Click [here](https://youtu.be/pobQgE4z-5Q?si=Tdff_a9ba__QErxH)
+
+### Results
+[BRIG IMAGE](https://github.com/Silantoi33/Genomic-Analysis-of-Carbapenem-Resistant-Pseudomonas-aeruginosa/blob/main/PA1088.fasta.jpg)
