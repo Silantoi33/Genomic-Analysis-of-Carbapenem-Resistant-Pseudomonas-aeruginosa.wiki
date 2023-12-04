@@ -288,4 +288,29 @@ conda activate raxml
 ```
 conda install raxml-ng
 ```
+### Run raxml-ng
+```
+raxml-ng --all --msa core_gene_alignment.aln --model LG+G8+F --tree pars{10} --bs-trees 200
+```
+### Output
+```
+core_gene_alignment.aln.raxml.bestModel  
+core_gene_alignment.aln.raxml.bootstraps  
+core_gene_alignment.aln.raxml.mlTrees  
+core_gene_alignment.aln.raxml.startTree
+core_gene_alignment.aln.raxml.bestTree   
+core_gene_alignment.aln.raxml.log         
+core_gene_alignment.aln.raxml.rba      
+core_gene_alignment.aln.raxml.support
+```
+## Visualization of Phylogenetic tree using ITOL
+Google itol
 
+go to upload a tree
+
+upload this output file from raxml-ng ****core_gene_alignment.aln.raxml.bestTree****
+
+after uploading on the left side of your screen, on Branch lengths tap "ignore" to visualize your tree.
+
+###
+[Tree](https://itol.embl.de/tree/418957297891701678638)
