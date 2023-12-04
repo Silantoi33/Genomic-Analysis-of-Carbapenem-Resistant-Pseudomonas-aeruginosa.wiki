@@ -74,6 +74,37 @@ PHST01.1.fsa_nt	paeruginosa	277
 ```
 conda create -n abricate -c bioconda abricate
 ```
+### List dependencies;
+```
+conda activate abricate
+```
+```
+abricate --list
+```
+all databases available in abricate will be listed
+### output
+```
+DATABASE	SEQUENCES	DBTYPE	DATE
+ecoli_vf	2701	nucl	2021-Mar-27
+resfinder	3142	nucl	2023-Nov-10
+ecoh	597	nucl	2021-Mar-27
+megares	6635	nucl	2021-Mar-27
+ncbi	5386	nucl	2021-Mar-27
+card	2631	nucl	2021-Mar-27
+plasmidfinder	460	nucl	2021-Mar-27
+argannot	2223	nucl	2021-Mar-27
+vfdb	2597	nucl	2021-Mar-27
+```
+
+We will use **CARD, ResFinder, & Vfdb**
+#### CARD
+The **Comprehensive Antibiotic Resistance Database** (CARD; http://arpcard.mcmaster.ca) is a manually curated resource containing high quality reference data on the molecular basis of antimicrobial resistance (AMR), with an emphasis on the genes, proteins and mutations involved in AMR. 
+
+#### ResFinder
+ResFinder uses BLAST for identification of acquired antimicrobial resistance genes in whole-genome data.
+
+#### Vfdb
+The **virulence factor database** (VFDB, http://www.mgc.ac.cn/VFs/) provides up-to-date knowledge of virulence factors (VFs) of various bacterial pathogens. 
 ## Bash script
 ```
 #do resfinder and card
