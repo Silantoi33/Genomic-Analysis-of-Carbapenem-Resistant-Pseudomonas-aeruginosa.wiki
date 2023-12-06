@@ -2,8 +2,13 @@
 We obtained the sequences of all our strains from NCBI-GenBank by utilizing the provided accession numbers. The sequences were previously assembled, and unfortunately, we were unable to locate raw data for further analysis. The data retrieval was conducted through the Ubuntu terminal.
 
 ## Setup
+
 ```
+sudo apt install python3-pip
 pip install ncbi-acc-download
+
+ncbi-acc-download Version=0.2.8
+
 ```
 
 ## Bash script
@@ -13,6 +18,7 @@ pip install ncbi-acc-download
 #Date: 27/11/2023
 #Modified Date: 27/11/2023
 #Use: bash script name
+
 #loops through each file
 #links
 
