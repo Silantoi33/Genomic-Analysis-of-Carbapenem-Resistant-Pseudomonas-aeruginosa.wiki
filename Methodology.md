@@ -102,7 +102,7 @@ Version= abricate 1.0.1
 abricate --list
 ```
 all databases available in abricate will be listed
-### output
+### Output
 ```
 DATABASE	SEQUENCES	DBTYPE	DATE
 ecoli_vf	2701	nucl	2021-Mar-27
