@@ -335,9 +335,9 @@ core_gene_alignment.aln.raxml.support
 ```
 ## Visualization of Phylogenetic tree using (Interactive Tree Of Life) [ITOL](https://itol.embl.de/)
 
-upload this output file from raxml-ng ****core_gene_alignment.aln.raxml.bestTree****
+- Upload this output file from raxml-ng ****core_gene_alignment.aln.raxml.bestTree****
 
-after uploading on the left side of your screen, on Branch lengths tap "ignore" to visualize your tree.
+- Once uploaded, on the left side of your screen, on Branch lengths tap "ignore" to visualize your tree.
 
 ### Results
 [Tree](https://github.com/Silantoi33/Genomic-Analysis-of-Carbapenem-Resistant-Pseudomonas-aeruginosa/blob/main/Screenshot%20from%202023-12-01%2017-22-43.png)
