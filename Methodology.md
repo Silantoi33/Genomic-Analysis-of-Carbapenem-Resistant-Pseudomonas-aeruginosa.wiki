@@ -93,6 +93,9 @@ conda create -n abricate -c bioconda abricate
 ### List dependencies;
 ```
 conda activate abricate
+
+Version= abricate 1.0.1
+
 ```
 ```
 abricate --list
