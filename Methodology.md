@@ -52,7 +52,6 @@ done
                                                    PHST01.1.fsa_nt
 
 ```
-
 # Step 2: Running strain typing (MLST)
 ## Bash script
 ```
@@ -60,8 +59,10 @@ done
 #Authors: Silantoi & Kevin
 #Date: 27/11/2023
 #Modified Date: 27/11/2023
-#Use: bash script name
+#Usage: bash script name
 # do mlst
+
+conda activate mlst
 
 for a in *.fa
 do
@@ -200,6 +201,9 @@ conda activate prokka
 ```
 ```
 conda install -c bioconda prokka
+
+Version=prokka 1.11
+
 ```
 ### Script
 ```
@@ -240,17 +244,22 @@ PHSS01.1_prokka
 PHST01.1_prokka
 ```
 ## Step 5: Gene alignment using Roary 3.13.0
+#Roary-is a high speed stand alone pan genome pipeline, which takes annotated assemblies in GFF3 format (produced by Prokka (Seemann, 2014)) and calculates the pan genome
 ### Setup
 ```
 conda create -n roary
+
 ```
 ```
 conda activate roary
+
 ```
 ```
 mamba install roary
+Version=roary 3.13.0
 ```
-Prokka output has .gff files. The .gff files are used in roary pipeline to align genes.
+Prokka output files are in the.gff file format. 
+The .gff files are used in roary pipeline to align genes.
 
 We `cd` to all prokka results directory and copied the .gff files to new directory called GFF
 
@@ -264,13 +273,14 @@ CP021380.2.gff
 LVXB01.1.gff  
 PHSS01.1.gff  
 PHST01.1.gff
+
 ```
 ### Roary Command to alignment .gff files
 ```
 roary -f roaryresults -e -n -v -mafft -p 16 *.gff
 
 ```
-### Outout
+### Output
 ```
 accessory_binary_genes.fa         
 accessory.header.embl          
@@ -300,6 +310,7 @@ The file that has aligned sequences is ****core_gene_alignment.aln****
 ## Setup
 ```
 conda create -n raxml
+
 ```
 ```
 conda activate raxml
@@ -322,10 +333,7 @@ core_gene_alignment.aln.raxml.log
 core_gene_alignment.aln.raxml.rba      
 core_gene_alignment.aln.raxml.support
 ```
-## Visualization of Phylogenetic tree using ITOL
-Google itol
-
-go to upload a tree
+## Visualization of Phylogenetic tree using (Interactive Tree Of Life) [ITOL](https://itol.embl.de/)
 
 upload this output file from raxml-ng ****core_gene_alignment.aln.raxml.bestTree****
 
