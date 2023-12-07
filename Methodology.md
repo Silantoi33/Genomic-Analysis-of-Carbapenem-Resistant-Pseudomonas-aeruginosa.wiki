@@ -341,6 +341,7 @@ core_gene_alignment.aln.raxml.support
 
 ### Results
 [Tree](https://github.com/Silantoi33/Genomic-Analysis-of-Carbapenem-Resistant-Pseudomonas-aeruginosa/blob/main/Screenshot%20from%202023-12-01%2017-22-43.png)
+[CSI phylogeny tree](https://github.com/Silantoi33/Genomic-Analysis-of-Carbapenem-Resistant-Pseudomonas-aeruginosa/blob/main/Tree_CSI%20phylogeny.png)
 
 # Step 7: Comparative Genomic Analysis Using BRIG 0.95
 We followed a youtube tutorial to use BRIG
