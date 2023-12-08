@@ -6,8 +6,8 @@ Carbapenem resistance, frequently linked to carbapenemase production like serine
 Despite genomic studies on human SPM-1-positive isolates, there is a lack of sequence data for environmental isolates. Recognizing the critical importance of such pathogens, this study aims to furnish genomic data and assess the virulence potential of carbapenem-resistant SPM-1-positive P. aeruginosa strains isolated from polluted urban rivers in Brazil.
 
 The SPM-1 Pseudomonas aeruginosa strains that were used during this study were;
-* **Pa19 ** Tietê River, GenBank accession number: [PHST01000000](https://sra-download.ncbi.nlm.nih.gov/traces/wgs03/wgs_aux/PH/ST/PHST01/PHST01.1.fsa_nt.gz) and 
-* **Pa151 ** (Pinheiros River, GenBank accession number: [PHSS00000000.1](https://sra-download.ncbi.nlm.nih.gov/traces/wgs03/wgs_aux/PH/SS/PHSS01/PHSS01.1.fsa_nt.gz).
+* **Pa19** Tietê River, GenBank accession number: [PHST01000000](https://sra-download.ncbi.nlm.nih.gov/traces/wgs03/wgs_aux/PH/ST/PHST01/PHST01.1.fsa_nt.gz) and 
+* **Pa151** (Pinheiros River, GenBank accession number: [PHSS00000000.1](https://sra-download.ncbi.nlm.nih.gov/traces/wgs03/wgs_aux/PH/SS/PHSS01/PHSS01.1.fsa_nt.gz).
 
 They compared the sequences of these strains against publicly available genome sequences of clinical SPM-1 producing _P. aeruginosa_;
 * CCBH4851 (catheter tip, GenBank accession number [CP021380.2](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000763245.3/))
