@@ -89,7 +89,7 @@ LVXB01.1.fsa_nt	paeruginosa	277
 PHSS01.1.fsa_nt	paeruginosa	277
 PHST01.1.fsa_nt	paeruginosa	277
 ```
-# Step 3: Screening for AMR Genes
+# Step 3: Screening for AMR, Virulence and Plasmid determinants
 ## Abricate
 ### Setup
 ```
