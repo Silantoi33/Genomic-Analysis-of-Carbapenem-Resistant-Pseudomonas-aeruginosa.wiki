@@ -21,7 +21,7 @@ Strains were retrieved from NCBI GenBank database.14 For SNP-based analysis (Sin
 Virulence potential of _P. aeruginosa_ Pa19 and Pa151 strains was evaluated using the Galleria mellonella infection model
 
 ### Whole Genome Sequencing and Genomic Analysis
-1. Genomic DNA of Pa19 & Pa151 were extractedusing PureLink Quick Gel Extraction & PCR Purifcation Combo Kit 
+1. Genomic DNA of Pa19 & Pa151 were extracted using PureLink Quick Gel Extraction & PCR Purifcation Combo Kit 
 2. Illumina paired-end libraries were constructed using a Nextera XT DNA Library Preparation Kit (Illumina Inc.), according to the manufacturer’s guidelines. 
 3. Whole genome sequencing was performed using an Illumina MiSeq platform with 300-bp read lengths.
 4. Reads were de novo assembled using SPAdes 3.13,1 and the resulting contigs were  automatically annotated by NCBI Prokaryotic Genome Annotation Pipeline (PGAP) version 3.2
