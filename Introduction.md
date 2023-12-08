@@ -16,6 +16,6 @@ They compared the sequences of these strains against publicly available genome s
 * PA12117 (bloodstream, GenBank accession number: [LVXB00000000.1](https://sra-download.ncbi.nlm.nih.gov/traces/wgs03/wgs_aux/LV/XB/LVXB01/LVXB01.1.fsa_nt.gz)) and
 * PA7790 (tracheal aspirate, GenBank accession number: [CP014999.1](https://www.ncbi.nlm.nih.gov/nuccore/CP014999.1))
 
-Strains were retrieved from NCBI GenBank database.14 For SNP-based analysis, the genome of the _P. aeruginosa_ strain PAO1 (ST549) was used as reference (GenBank accession number: [AE004091.2](https://www.ncbi.nlm.nih.gov/nuccore/AE004091))
+Strains were retrieved from NCBI GenBank database.14 For SNP-based analysis (Single Nucleotide Polymorphisms), the genome of the _P. aeruginosa_ strain PAO1 (ST549) was used as reference (GenBank accession number: [AE004091.2](https://www.ncbi.nlm.nih.gov/nuccore/AE004091))
 
 Virulence potential of _P. aeruginosa_ Pa19 and Pa151 strains was evaluated using the Galleria mellonella infection model
