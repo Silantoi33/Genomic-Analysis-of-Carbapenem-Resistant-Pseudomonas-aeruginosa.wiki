@@ -29,7 +29,7 @@ Virulence potential of _P. aeruginosa_ Pa19 and Pa151 strains was evaluated usin
 6. **Multi-locus Sequence Typing** prediction was performed using MLST v.2.0.
 7. Heavy metal (HM) resistance genes were manually identifed using the NCBI database6 and Geneious Prime version 2020.04
 8. Phage prediction was performed by Genome Detective Virus Tool software
-9. rmtD gene was detected and aligned by BLASTn against the rmtD1 allele of the P. aeruginosa (PA0905 strain), recovered from a human patient (GenBank accession number. DQ914960).
+9. The _rmtD_ gene was detected and aligned by BLASTn against the _rmtD1_ allele of the _P. aeruginosa_ (PA0905 strain), recovered from a human patient (GenBank accession number. DQ914960).
 10. **virulence genes**, effux systems, and regulators were determined through the Virulence Factor Database.8 
 11. Serotype was predicted using Past 1.0 
 12. SNP-based **phylogenetic analysis** was performed by using Prokka 1.13.4
