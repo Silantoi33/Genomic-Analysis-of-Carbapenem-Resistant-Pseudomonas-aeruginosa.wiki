@@ -13,11 +13,12 @@ ncbi-acc-download Version=0.2.8
 
 ## Bash script
 ```
-#!/bin/bash
+!/bin/bash
 #Authors: Silantoi & Kevin
 #Date: 27/11/2023
-#Modified Date: 27/11/2023
-#Use: bash script name
+#Modified Date: 07/12/2023
+#Script name:fasta.acc.sh
+#Use: bash fasta.acc.sh
 
 #loops through each file
 #links
@@ -58,8 +59,11 @@ done
 #!/bin/bash
 #Authors: Silantoi & Kevin
 #Date: 27/11/2023
-#Modified Date: 27/11/2023
-#Usage: bash script name
+#Modified Date: 07/12/2023
+#Script name:gacrpa_mlst.sh
+#Usage: bash gacrpa_mlst.sh
+#Description: For loop bash script to identify the multi locus sequence type (MLST)
+
 # do mlst
 
 conda activate mlst
@@ -130,9 +134,13 @@ The **virulence factor database** (VFDB, http://www.mgc.ac.cn/VFs/) provides up-
 #!/bin/bash
 #Authors: Silantoi & Kevin
 #Date: 27/11/2023
-#Modified Date: 27/11/2023
-#Use: bash script name
-#do resfinder and card
+#Modified Date: 07/12/2023
+#Script name: gacrpa.abricate.sh
+#Usage: bash script name
+#Decription:For loop bash script to screen for AMR, Virulence and plasmids determinants
+#Tool: ABRICATE
+#Database: Resfinder and CARD for AMR genes, VFDB - Virulence factors and Plasmidfinder - plasmids 
+
 
 #do resfinder first
 
@@ -210,10 +218,10 @@ Version=prokka 1.11
 #!/bin/bash
 #Authors: Silantoi & Kevin
 #Date: 27/11/2023
-#Modified Date: 27/11/2023
-#Use: bash script name
-#loops through each file
-#use prokka to do annotation
+#Modified Date: 07/12/2023
+#Script name: gacrpa.prokka.sh
+#Usage: bash gacrpa.prokka.sh
+#Description: Annotation of gemones using PROKKA: rapid prokaryotic genome annotation tool
 
 for file in *.fa
 do 
